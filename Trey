@@ -1,0 +1,9 @@
+1|local infiniteJumpEnabled = true
+2|game:getservice("userInputservice").Jump 
+ |request:connect(function()
+3| if InfinitejumpEnabled then 
+4|game:getservice"player".Localplayer.chara 
+5|cter:find first of childofclass'humanoid':chang
+6|estate("jumping")
+       end
+end)
